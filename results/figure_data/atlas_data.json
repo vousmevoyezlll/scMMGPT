@@ -1,0 +1,40 @@
+{
+  "PBMC": {
+    "focus": "Naive B",
+    "targets": [
+      "FCER2",
+      "CD79A",
+      "BACH2"
+    ],
+    "headline": "B-cell receptor program",
+    "recall": [
+      0.344,
+      0.504
+    ],
+    "n_ATAC": 9631,
+    "n_focus": 125,
+    "n_go": 4,
+    "n_signature": 150,
+    "n_background": 8820,
+    "recovered_examples": 1
+  },
+  "Kidney": {
+    "focus": "PT",
+    "targets": [
+      "LRP2",
+      "ALDOB",
+      "SLC22A6"
+    ],
+    "headline": "Proximal tubule transport program",
+    "recall": [
+      0.9475452476427875,
+      0.9515552183808389
+    ],
+    "n_ATAC": 24205,
+    "n_focus": 9227,
+    "n_go": 14,
+    "n_signature": 150,
+    "n_background": 7843,
+    "recovered_examples": 1
+  }
+}

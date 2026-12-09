@@ -1,0 +1,3 @@
+case,ATAC_index,RNA_index,subtype,baseline_call,recovered,fingerprint_gene,fingerprint_peak,fingerprint_UMI,fingerprint_weight,fingerprint_level,posthoc_TF,posthoc_target,posthoc_direction,posthoc_target_UMI,posthoc_exact_peaks_detected,posthoc_TF_UMI,posthoc_motif_percentile,posthoc_source,context_PMID
+M1,1775,4502,PT,PT_VCAM1,True,ABCC3,chr17:50634335-50638239,4,0.2694915235042572,RNA child fingerprint,HNF4A,LRP2,1,34.0,3,3.0,0.9598461038257289,14B literature,30582012
+M2,11024,10457,PT,PT,False,AQP4-AS1,chr18:27118911-27119592,10,0.2570982575416565,RNA child fingerprint,HNF4A,LRP2,1,17.0,3,1.0,0.9503088761244175,14B literature,30582012

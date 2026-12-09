@@ -1,0 +1,3 @@
+case,ATAC_index,RNA_index,subtype,baseline_call,recovered,fingerprint_gene,fingerprint_peak,fingerprint_UMI,fingerprint_weight,fingerprint_level,posthoc_TF,posthoc_target,posthoc_direction,posthoc_target_UMI,posthoc_exact_peaks_detected,posthoc_TF_UMI,posthoc_motif_percentile,posthoc_source,context_PMID
+M1,4967,8816,Naive B,Intermediate B,True,EAF2,chr3:121833906-121836853,4,0.2081686109304428,RNA child fingerprint,PAX5,FCER2,1,3.0,3,2.0,0.58,14B literature,12731041
+M2,5195,4052,Naive B,Naive B,False,RHEX,chr1:206050253-206051520,1,0.23935465514659882,RNA child fingerprint,PAX5,FCER2,1,1.0,3,3.0,0.42,14B literature,12731041
